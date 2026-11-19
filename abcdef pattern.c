@@ -9,9 +9,7 @@ int main()
             if (ch>= 'G') {
                 ch= 'A';
             } 
-            else {
-                ch++;
-            }           
+                  
         }
         printf("\n");
     }
